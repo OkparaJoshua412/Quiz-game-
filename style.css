@@ -1,0 +1,123 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+body.login-body {
+  background: linear-gradient(-45deg, #1e1e2f, #ff9800, #ffcc00, #ff5722);
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== LOGIN CARD ===== */
+.login-card {
+  background: #fff;
+  border-radius: 25px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+/* ===== LOGO & SUBTITLE ===== */
+.logo {
+  font-size: 32px;
+  color: #ff9800;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.2);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 5px rgba(255,152,0,0.6);
+}
+
+/* ===== BUTTON ===== */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1e1e2f;
+  background: linear-gradient(135deg, #ff9800, #ffcc00);
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.login-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-card button:active {
+  transform: scale(0.97);
+}
+
+/* ===== LOGIN MESSAGE ===== */
+#login-message {
+  margin-top: 15px;
+  font-weight: 600;
+  color: green;
+  min-height: 20px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* ===== SMALL SCREEN RESPONSIVENESS ===== */
+@media (max-width: 450px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .login-card input, .login-card button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}

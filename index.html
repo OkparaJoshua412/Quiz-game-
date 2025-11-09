@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Quiz Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-card">
+    <h1 class="logo">🧠 SmartQuiz</h1>
+    <p class="subtitle">Enter your name to start playing</p>
+
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Your name" required>
+      <button type="submit">Play Now</button>
+    </form>
+
+    <p id="login-message"></p>
+  </div>
+
+  <script>
+    const form = document.getElementById("login-form");
+    const usernameInput = document.getElementById("username");
+    const message = document.getElementById("login-message");
+
+    // Check if user already exists in localStorage
+    const savedUser = localStorage.getItem("smartquizUser");
+    if (savedUser) {
+      window.location.href = "quiz.html"; // auto redirect if name exists
+    }
+
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const name = usernameInput.value.trim();
+      if (name) {
+        localStorage.setItem("smartquizUser", name); // save locally
+        message.style.color = "green";
+        message.textContent = `Welcome, ${name}! Redirecting...`;
+        setTimeout(() => window.location.href = "front.html", 1000);
+      } else {
+        message.style.color = "red";
+        message.textContent = "Please enter your name!";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+/* 🌈 Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #000000, #ffcc00);
+  color: #333;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🧠 Login Page */
+.login-body {
+  background: linear-gradient(135deg, #ffcc00, #000000);
+}
+
+.login-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease;
+}
+
+.logo {
+  font-size: 2em;
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ffcc00;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #000;
+  color: #ffcc00;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* 🧩 Quiz Page */
+.quiz-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  animation: popIn 0.8s ease;
+}
+
+h1 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+#welcome {
+  font-weight: 500;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* Category Section */
+#category-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#category-select {
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#category-select:focus {
+  border-color: #ffcc00;
+}
+
+#start-btn {
+  width: 60%;
+  padding: 10px;
+}
+
+/* Quiz Box */
+#quiz-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+#question {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+#options button {
+  background: #000;
+  color: #ffcc00;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#options button:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+#next-btn {
+  width: 50%;
+}
+
+#score {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+/* ✅ Correct / ❌ Wrong feedback animation */
+#options button {
+  transition: all 0.3s ease;
+}
+
+#options button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.8;
+}

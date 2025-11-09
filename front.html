@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Quiz Game</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="front.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>🧠 Smart Quiz Game</h1>
+    <p id="welcome"></p>
+
+    <!-- Category selection -->
+    <div id="category-box">
+      <h2>Choose a Category</h2>
+      <select id="category-select">
+        <option value="">-- Select Category --</option>
+        <option value="9">General Knowledge</option>
+        <option value="18">Science: Computers</option>
+        <option value="21">Sports</option>
+        <option value="23">History</option>
+        <option value="27">Animals</option>
+        <option value="17">Science & Nature</option>
+        <option value="22">Geography</option>
+      </select>
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz box -->
+    <div id="quiz-box" style="display: none;">
+      <p id="question">Loading question...</p>
+      <div id="options"></div>
+      <br><br>
+      <button id="next-btn">Next</button>
+      <br><br>
+      <a href="front.html">
+      <button style="color:red;">restart </button>
+      </a>
+      <p id="score">Score: 0</p>
+    </div>
+  </div>
+
+  <script src="front.js"></script>
+</body>
+</html>
